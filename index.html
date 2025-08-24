@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOC Services - Security Operations Center</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>SOC Services</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#tools">Tools</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Professional SOC Services</h1>
+                <p>Comprehensive Security Operations Center solutions to protect your organization from cyber threats</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Our Services</a>
+                    <a href="#tools" class="btn btn-secondary">View Tools</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="security-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our SOC Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>24/7 Monitoring</h3>
+                    <p>Continuous monitoring of your infrastructure for real-time threat detection and response.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3>Incident Response</h3>
+                    <p>Rapid response to security incidents with expert analysis and containment strategies.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Threat Intelligence</h3>
+                    <p>Advanced threat intelligence gathering and analysis to stay ahead of emerging threats.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h3>Vulnerability Management</h3>
+                    <p>Comprehensive vulnerability assessment and remediation services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="tools">
+        <div class="container">
+            <h2>Open Source SOC Tools</h2>
+            <p class="section-subtitle">We leverage industry-leading open source security tools to provide comprehensive protection</p>
+            
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <img src="https://via.placeholder.com/120x120/2563eb/ffffff?text=Wazuh" alt="Wazuh">
+                    </div>
+                    <h3>Wazuh</h3>
+                    <p>Open source security platform for threat detection, integrity monitoring, incident response, and compliance.</p>
+                    <div class="tool-tags">
+                        <span class="tag">SIEM</span>
+                        <span class="tag">EDR</span>
+                        <span class="tag">Compliance</span>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <img src="https://via.placeholder.com/120x120/059669/ffffff?text=Suricata" alt="Suricata">
+                    </div>
+                    <h3>Suricata</h3>
+                    <p>High-performance Network IDS, IPS and Network Security Monitoring engine.</p>
+                    <div class="tool-tags">
+                        <span class="tag">IDS/IPS</span>
+                        <span class="tag">Network</span>
+                        <span class="tag">Real-time</span>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <img src="https://via.placeholder.com/120x120/dc2626/ffffff?text=Zeek" alt="Zeek">
+                    </div>
+                    <h3>Zeek (Bro)</h3>
+                    <p>Powerful network analysis framework focused on network security monitoring.</p>
+                    <div class="tool-tags">
+                        <span class="tag">Network Analysis</span>
+                        <span class="tag">Protocol</span>
+                        <span class="tag">Monitoring</span>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <img src="https://via.placeholder.com/120x120/7c3aed/ffffff?text=OSSEC" alt="OSSEC">
+                    </div>
+                    <h3>OSSEC</h3>
+                    <p>Open source host-based intrusion detection system for log analysis, file integrity monitoring, and more.</p>
+                    <div class="tool-tags">
+                        <span class="tag">HIDS</span>
+                        <span class="tag">Log Analysis</span>
+                        <span class="tag">FIM</span>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <img src="https://via.placeholder.com/120x120/ea580c/ffffff?text=Snort" alt="Snort">
+                    </div>
+                    <h3>Snort</h3>
+                    <p>Open source network intrusion prevention system capable of real-time traffic analysis and packet logging.</p>
+                    <div class="tool-tags">
+                        <span class="tag">NIDS</span>
+                        <span class="tag">Packet Analysis</span>
+                        <span class="tag">Real-time</span>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <img src="https://via.placeholder.com/120x120/0891b2/ffffff?text=ELK" alt="ELK Stack">
+                    </div>
+                    <h3>ELK Stack</h3>
+                    <p>Elasticsearch, Logstash, and Kibana for centralized logging, search, and visualization.</p>
+                    <div class="tool-tags">
+                        <span class="tag">Logging</span>
+                        <span class="tag">Analytics</span>
+                        <span class="tag">Visualization</span>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <img src="https://via.placeholder.com/120x120/16a34a/ffffff?text=MISP" alt="MISP">
+                    </div>
+                    <h3>MISP</h3>
+                    <p>Open source threat intelligence platform for sharing, storing, and correlating indicators of compromise.</p>
+                    <div class="tool-tags">
+                        <span class="tag">Threat Intel</span>
+                        <span class="tag">IOC</span>
+                        <span class="tag">Sharing</span>
+                    </div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-image">
+                        <img src="https://via.placeholder.com/120x120/be185d/ffffff?text=TheHive" alt="TheHive">
+                    </div>
+                    <h3>TheHive</h3>
+                    <p>Scalable, open source security incident response platform designed to make life easier for SOCs.</p>
+                    <div class="tool-tags">
+                        <span class="tag">Incident Response</span>
+                        <span class="tag">Case Management</span>
+                        <span class="tag">Collaboration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Ready to enhance your security posture? Contact us today.</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>soc@yourcompany.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+1 (555) 123-4567</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>123 Security Street, Cyber City, CC 12345</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 SOC Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
